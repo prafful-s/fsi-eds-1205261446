@@ -1,22 +1,14 @@
 {
   "mappings": [
-    "/content/carvelo/language-masters/en:/",
-    "/content/carvelo/language-masters/en/:/en/",
-    "/content/carvelo/language-masters/fr/:/fr/",
-    "/content/carvelo/language-masters/fr:/fr",
-    "/content/carvelo/language-masters/es/:/es/",
-    "/content/carvelo/language-masters/es:/es",
-    "/content/carvelo/language-masters/ja/:/ja/",
-    "/content/carvelo/language-masters/ja:/ja",
-    "/content/carvelo/language-masters/de/:/de/",
-    "/content/carvelo/language-masters/de:/de",
-    "/content/carvelo/configuration:/.helix/config.json",
-    "/content/carvelo/metadata:/metadata.json",
-    "/content/carvelo/redirects:/redirects.json",
-    "/content/carvelo/placeholders:/placeholders.json"
+    "/content/pbakliwal/fsi-20260512-201624/language-masters/en:/",
+    "/content/pbakliwal/fsi-20260512-201624/language-masters/en/:/en/",
+    "/content/pbakliwal/fsi-20260512-201624/configuration:/.helix/config.json",
+    "/content/pbakliwal/fsi-20260512-201624/metadata:/metadata.json",
+    "/content/pbakliwal/fsi-20260512-201624/redirects:/redirects.json",
+    "/content/pbakliwal/fsi-20260512-201624/placeholders:/placeholders.json"
   ],
   "includes": [
-    "/content/carvelo/",
-    "/content/dam/carvelo/"
+    "/content/pbakliwal/fsi-20260512-201624/",
+    "/content/dam/pbakliwal/fsi-20260512-201624/"
   ]
 }
